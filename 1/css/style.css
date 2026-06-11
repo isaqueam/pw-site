@@ -1,0 +1,388 @@
+/* Página 1 | index */
+.container{
+     
+
+    background:linear-gradient(
+        135deg,
+        #c4740c,
+        #853e04,
+        #b6571b,
+        #4f2a06
+    );
+
+    
+    animation:aparecer 1s ease;
+}
+
+.container h1{
+  text-align: center;
+  font-size: 50px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.container h2{
+  color: darkslategrey;;
+  text-align: center;
+  font-size: 30px;
+  font-family: monospace;
+}
+
+.container2{
+  display: flex;
+  justify-content: center;
+  background-color: rgb(224, 163, 20);
+}
+
+.container2 h2{
+  color: darkslategrey;
+}
+
+.container3{
+  text-align: center;
+}
+.container3:hover img{
+   transform:scale(1.05);
+}
+
+.container3:hover{
+  scale: 1.03;
+  transition: 0.67s;
+}
+
+/* ----------------------------------------------------- */
+
+/* Página 2 | index2 */
+.container4{
+  background-color: rgb(238, 172, 87);
+  margin-left: 315px;
+  margin-right: 315px;
+  border-radius: 50px;
+}
+
+.container4 h1{
+  color: black;
+  text-align: center;
+  font-size: 45px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.container5{
+  background-color: rgb(238, 172, 87);
+  margin-left: 415px;
+  margin-right: 415px;
+  margin-top: 50px;
+  border-radius: 50px;
+}
+
+.container5 h2{
+  color: black;
+  text-align: center;
+  font-size: 30px;
+  font-family: monospace;
+}
+
+.container6{
+  background-color: rgb(238, 172, 87);
+  margin-left: 425px;
+  margin-right: 425px;
+  border-radius: 50px;
+}
+
+.container6:hover{
+  scale: 1.03;
+  transition: 0.45s;
+}
+
+.container6 h1{
+  color: rgb(255, 255, 255);
+  text-align: center;
+}
+
+.container6 ul{
+  width: fit-content;
+  margin-left: 45px;
+  padding: 0;
+}
+
+.container6 li{
+  color: darkslategrey;
+  margin-bottom: 10px;
+}
+
+.container7{
+  background-color: rgb(238, 172, 87);
+  margin-left: 425px;
+  margin-right: 425px;
+  border-radius: 50px;
+}
+
+.container7:hover{
+  scale: 1.03;
+  transition: 0.45s;
+}
+
+.container7 h1{
+  color: rgb(255, 255, 255);
+  text-align: center;
+}
+
+.container7 ul{
+  width: fit-content;
+  margin-left: 40px;
+  padding: 0;
+}
+.container7 li{
+  color: darkslategrey;
+  margin-bottom: 10px;
+}
+
+.container8{
+  background-color: rgb(238, 172, 87);
+  margin-top: 50px;
+  margin-left: 475px;
+  margin-right: 475px;
+  border-radius: 50px;
+}
+
+.container8 h2{
+  color: black;
+  text-align: center;
+  font-size: 30px;
+  font-family: monospace;
+}
+
+.container9{
+  background-color: rgb(238, 172, 87);
+  margin-left: 300px;
+  margin-right: 300px;
+  border-radius: 50px;
+}
+
+.container9:hover{
+  scale: 1.03;
+  transition: 0.45s;
+}
+
+.container9 h1{
+  color: rgb(255, 255, 255);
+  text-align: center;
+}
+
+.container9 ol{
+  width: fit-content;
+  margin-left: 35px;
+  padding: 0;
+}
+
+.container9 li{
+  color: darkslategrey;
+  margin-bottom: 10px;
+}
+
+.container10{
+  background-color: rgb(238, 172, 87);
+  margin-left: 300px;
+  margin-right: 300px;
+  border-radius: 50px;
+}
+
+.container10:hover{
+  scale: 1.03;
+  transition: 0.45s;
+}
+
+.container10 h1{
+  color: rgb(255, 255, 255);
+  text-align: center;
+}
+
+.container10 ol{
+  width: fit-content;
+  margin-left: 40px;
+  padding: 0;
+}
+
+.container10 li{
+  color: darkslategrey;
+  margin-bottom: 10px;
+}
+
+/* ----------------------------------------------------- */
+
+/* Página 3 | index3 */
+
+.container11{
+  background-color: rgb(243, 149, 95);
+  margin-left: 300px;
+  margin-right: 300px;
+  border-radius: 50px;
+}
+
+.container11 h1{
+  color: black;
+  text-align: center;
+  font-size: 45px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.container12{
+  background-color: rgb(243, 149, 95);
+  margin-left: 415px;
+  margin-right: 415px;
+  margin-top: 50px;
+  border-radius: 50px;
+}
+
+.container12 h2{
+  color: black;
+  text-align: center;
+  font-size: 30px;
+  font-family: monospace;
+}
+
+.container13{
+  background-color: rgb(243, 149, 95);
+  margin-left: 425px;
+  margin-right: 425px;
+  border-radius: 50px;
+}
+
+.container13:hover{
+  scale: 1.03;
+  transition: 0.45s;
+}
+
+.container13 h1{
+  color: rgb(255, 255, 255);
+  text-align: center;
+}
+
+.container13 ul{
+  width: fit-content;
+  margin-left: 45px;
+  padding: 0;
+}
+
+.container13 li{
+  color: darkslategrey;
+  margin-bottom: 10px;
+}
+
+.container14{
+  background-color: rgb(243, 149, 95);
+  margin-left: 425px;
+  margin-right: 425px;
+  border-radius: 50px;
+}
+
+.container14:hover{
+  scale: 1.03;
+  transition: 0.45s;
+}
+
+.container14 h1{
+  color: rgb(255, 255, 255);
+  text-align: center;
+}
+
+.container14 ul{
+  width: fit-content;
+  margin-left: 50px;
+  padding: 0;
+}
+
+.container14 li{
+  color: darkslategrey;
+  margin-bottom: 10px;
+}
+
+.container15{
+  background-color: rgb(243, 149, 95);
+  margin-top: 50px;
+  margin-left: 475px;
+  margin-right: 475px;
+  border-radius: 50px;
+}
+
+.container15 h2{
+  color: black;
+  text-align: center;
+  font-size: 30px;
+  font-family: monospace;
+}
+
+.container16{
+  background-color: rgb(243, 149, 95);
+  margin-left: 300px;
+  margin-right: 300px;
+  border-radius: 50px;
+}
+
+.container16:hover{
+  scale: 1.03;
+  transition: 0.45s;
+}
+
+.container16 h1{
+  color: rgb(255, 255, 255);
+  text-align: center;
+}
+
+.container16 ol{
+  width: fit-content;
+  margin-left: 70px;
+  padding: 0;
+}
+
+.container16 li{
+  color: darkslategrey;
+  margin-bottom: 10px;
+}
+
+.container17{
+  background-color: rgb(243, 149, 95);
+  margin-left: 300px;
+  margin-right: 300px;
+  border-radius: 50px;
+}
+
+.container17:hover{
+  scale: 1.03;
+  transition: 0.45s;
+}
+
+.container17 h1{
+  color: rgb(255, 255, 255);
+  text-align: center;
+}
+
+.container17 ol{
+  width: fit-content;
+  margin-left: 85px;
+  padding: 0;
+}
+
+.container17 li{
+  color: darkslategrey;
+  margin-bottom: 10px;
+}
+.btn{
+
+  display:block;
+
+  margin:20px;
+  padding:15px;
+
+  text-align:center;
+  text-decoration:none;
+
+  color:white;
+  background:#0077cc;
+
+  border-radius:10px;
+  font-weight:bold;
+}
+
+.btn:hover{
+    background:#00509d;
+}
